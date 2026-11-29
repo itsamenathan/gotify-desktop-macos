@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.2.11
 
 - Restored left-click access to Quick View on macOS 27. Right-click opens the menu.
 
